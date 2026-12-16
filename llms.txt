@@ -1,0 +1,19 @@
+# property-rerank-python
+
+> A typed Python example for reranking property-management search results.
+
+## What this repository proves
+
+User outcome: A small typed service boundary for moving property search ranking to an API.
+Use case: property search reranking
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `from src.property_rerank import InfraiReranker`
+
+Infrai capabilities used: ai.rerank
+Runnable entry points: see README.md
+Verification sources: `tests/test_property_rerank.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
